@@ -1,0 +1,73 @@
+v 4
+file . "imem_p1.vhd" "7f5bbc77884055acddad67d83d8d008e5c627bca" "20251201210746.085":
+  entity imem at 1( 0) + 0 on 501;
+  architecture behavioral of imem at 16( 460) + 0 on 502;
+file . "pipelinedcpu1.vhd" "135b4b252f5dec4b223457b903b20c1404b26f84" "20251201210746.407":
+  entity pipelinedcpu1 at 1( 0) + 0 on 503;
+  architecture behavioral of pipelinedcpu1 at 28( 804) + 0 on 504;
+file . "forwardingMUX.vhd" "ba78356c5b31f80f71e6745e0efe1e8d1b306560" "20251201210745.690":
+  entity forwardingmux at 1( 0) + 0 on 493;
+  architecture dataflow of forwardingmux at 17( 512) + 0 on 494;
+file . "shiftLeft.vhd" "068952d8260cf12bdf1c383434777c510cc77d31" "20251201210745.490":
+  entity shiftleft at 1( 0) + 0 on 489;
+  architecture dataflow of shiftleft at 13( 248) + 0 on 490;
+file . "pipeReg.vhd" "fa854cc0af597325381698782da0999b05b207c6" "20251201210745.295":
+  entity pipereg at 1( 0) + 0 on 485;
+  architecture behavioral of pipereg at 19( 409) + 0 on 486;
+file . "registers.vhd" "bac008a8df0e9b21bdc4e842af629cff81569ee4" "20251201210745.043":
+  entity registers at 2( 1) + 0 on 481;
+  architecture behaveioral of registers at 23( 703) + 0 on 482;
+file . "cpucontrol.vhd" "fc1dfbf87bd832eef186242988e8ecf9b7493a4e" "20251201210743.772":
+  entity cpucontrol at 1( 0) + 0 on 477;
+  architecture behavioral of cpucontrol at 33( 1337) + 0 on 478;
+file . "alu.vhd" "d689c432b50d5bf74efa834254fdc4191dc55136" "20251201210743.540":
+  entity alu at 1( 0) + 0 on 473;
+  architecture behavioral of alu at 20( 656) + 0 on 474;
+file . "add1.vhd" "9d5d0f198e2a678c7081301a744f1c08551bf8fa" "20251201210743.360":
+  entity add1 at 1( 0) + 0 on 469;
+  architecture dataflow of add1 at 20( 435) + 0 on 470;
+file . "shiftleft2.vhd" "6aa42a251927204c96ed7c325a411c5a7d058d48" "20251201210743.136":
+  entity shiftleft2 at 1( 0) + 0 on 465;
+  architecture dataflow of shiftleft2 at 12( 244) + 0 on 466;
+file . "mux64.vhd" "a28f8cf4b097a1f707968743a31a8174a7a99721" "20251201210742.968":
+  entity mux64 at 1( 0) + 0 on 461;
+  architecture dataflow of mux64 at 15( 437) + 0 on 462;
+file . "mux5.vhd" "066f2b258c211ec61d1e6ed8cf2e2daea1bf0414" "20251201210742.738":
+  entity mux5 at 1( 0) + 0 on 459;
+  architecture dataflow of mux5 at 16( 432) + 0 on 460;
+file . "pc.vhd" "9c6b75b149cef5272f8746192427f3b1787380a4" "20251201210743.047":
+  entity pc at 1( 0) + 0 on 463;
+  architecture behavioral of pc at 18( 728) + 0 on 464;
+file . "signextend.vhd" "6a501bf97d2b4c4ebbfa1061fd9dc8ffb6fd1cfe" "20251201210743.215":
+  entity signextend at 1( 0) + 0 on 467;
+  architecture dataflow of signextend at 13( 223) + 0 on 468;
+file . "add.vhd" "c6539c0f0ccd45e70841ccab66532f24ca04aa4e" "20251201210743.434":
+  entity add at 1( 0) + 0 on 471;
+  architecture structural of add at 24( 787) + 0 on 472;
+file . "alucontrol.vhd" "06c4af2673d1b6f23677b56eeae3853b56b67d33" "20251201210743.673":
+  entity alucontrol at 1( 0) + 0 on 475;
+  architecture behavioral of alucontrol at 19( 810) + 0 on 476;
+file . "dmem.vhd" "235910e0972a5e6b2f68f80440b521d0a1981253" "20251201210744.031":
+  entity dmem at 1( 0) + 0 on 479;
+  architecture behavioral of dmem at 23( 1065) + 0 on 480;
+file . "finalMuxSelect.vhd" "a26e96a6ee940b9d6d36662fa1c28755ff519951" "20251201210745.219":
+  entity finalmuxselect at 1( 0) + 0 on 483;
+  architecture behavioral of finalmuxselect at 19( 454) + 0 on 484;
+file . "shiftRight.vhd" "6c8583f74544790a227ebb5302c1e64830db7e62" "20251201210745.389":
+  entity shiftright at 1( 0) + 0 on 487;
+  architecture dataflow of shiftright at 13( 250) + 0 on 488;
+file . "controlMUX.vhd" "da4a822fcc111f7672ef39d288a8ace5fc00649b" "20251201210745.589":
+  entity controlmux at 1( 0) + 0 on 491;
+  architecture dataflow of controlmux at 35( 997) + 0 on 492;
+file . "forwardingUnit.vhd" "c6a6ed46a2b8901a53aa507f00bf504ac9415b17" "20251201210745.783":
+  entity forwardingunit at 1( 0) + 0 on 495;
+  architecture behavioral of forwardingunit at 18( 490) + 0 on 496;
+file . "hazardDetection.vhd" "f07c7a46af4a99c25bd28048c386d8af6d00b93e" "20251201210745.895":
+  entity hazarddetection at 1( 0) + 0 on 497;
+  architecture behavioral of hazarddetection at 17( 457) + 0 on 498;
+file . "pipecpu1_tb.vhd" "6ee149ba677aa300db51c61dca51dce6a0b00bd4" "20251201210746.889":
+  entity pipecpu_testbench at 1( 0) + 0 on 505;
+  architecture structural of pipecpu_testbench at 11( 295) + 0 on 506;
+file . "stallMUX.vhd" "89fe3b2fa1d28da6463bdf71de9a0ea125a2c8f6" "20251201210745.978":
+  entity stallmux at 1( 0) + 0 on 499;
+  architecture dataflow of stallmux at 19( 492) + 0 on 500;
